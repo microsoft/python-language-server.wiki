@@ -2,19 +2,17 @@
 
 The language server is able to cache some modules to disk, and reload them in future analysis sessions, giving better performance on frequently used modules.
 
-By default, the language server will cache the standard library, but this feature can be controlled by setting:
+By default, the language server will cache the standard library, but this feature can be controlled by setting `python.analysis.cachingLevel`. To enable the caching of the standard library:
 
 ```
 "python.analysis.cachingLevel": "System"
 ```
 
-To enable the caching of the standard library, or:
+Or to disable caching entirely:
 
 ```
 "python.analysis.cachingLevel": "None"
 ```
-
-To disable caching entirely.
 
 ## Deleting the cache
 
